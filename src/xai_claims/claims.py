@@ -124,7 +124,7 @@ def from_dalex(break_down, feature_names: Sequence[str], k: int = 3, source: str
     """Claims from a dalex break-down (the object returned by ``predict_parts`` or its ``result`` frame)."""
     df = getattr(break_down, "result", break_down)
     a = np.zeros(len(feature_names))
-    for name, contrib in zip(df["variable_name"], df["contribution"]):
+    for name, contrib in zip(df["variable_name"], df["contribution"], strict=False):
         if name in feature_names:
             a[list(feature_names).index(name)] = contrib
     return claims_from_attribution(a, feature_names, k, source, by)
@@ -135,7 +135,7 @@ def from_ebm(ebm, x, feature_names: Sequence[str], k: int = 3, source: str = "EB
     """Claims from the main-effect terms of an interpret ``ExplainableBoostingClassifier`` for case ``x``."""
     contrib = ebm.eval_terms(np.asarray(x, float).reshape(1, -1))[0]
     a = np.zeros(len(feature_names))
-    for term, v in zip(ebm.term_features_, contrib):
+    for term, v in zip(ebm.term_features_, contrib, strict=False):
         if len(term) == 1:
             a[term[0]] = v
     return claims_from_attribution(a, feature_names, k, source, by)
