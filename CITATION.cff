@@ -8,7 +8,7 @@ authors:
     given-names: "Şadi Evren"
     orcid: "https://orcid.org/0000-0002-7323-3695"
     affiliation: "The University of Texas at Dallas"
-version: 0.1.0
+version: 0.1.1
 doi: "10.5281/zenodo.24593226"
 date-released: 2026-11-27
 license: MIT

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-11-27)
+
+- README: verifying hermai explanations (narrative and counterfactual), relation to the Hermeneutic Circle Test.
+- No change to the library code.
+
 ## 0.1.0 (2026-11-27)
 
 First public release.

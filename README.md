@@ -94,6 +94,32 @@ verdicts exactly when the case's value lies below the certainty equivalent r_j o
 the direction of the effect. `xc.certainty_equivalent(verifier, x, "feature")` computes r_j; the test suite
 checks the result on logistic regression.
 
+## Verifying hermai explanations
+
+[hermai](https://github.com/BilgisayarKavramlari/hermai) (`pip install hermai`) produces local explanations with a
+narrative ("Feature 'X' increases the probability") and a counterfactual. Its sentences describe the local slope of a
+surrogate model, so their native reading is `SLOPE`. `xai-claims` reads the narrative directly:
+
+```python
+from hermai.perturbations.tabular import TabularPerturbationGenerator
+from hermai.explainers import LocalExplainer
+import xai_claims as xc
+
+generator = TabularPerturbationGenerator()
+generator.fit(X_train)
+explanation = LocalExplainer(model, generator).explain(x)
+
+claims = xc.from_hermai(explanation.narrative(), list(X_train.columns), k=3)
+verifier = xc.Verifier(model, X_train, seed=0)
+verifier.verify(x, claims)                                                   # verdict under each reading
+verifier.verify(x, [xc.CounterfactualClaim(explanation.counterfactual[X_train.columns], "hermai")])
+```
+
+The two packages are independent: hermai explains, xai-claims verifies, and xai-claims treats hermai like any other
+library. The Claim Verification Rate of the Hermeneutic Circle Test (Şeker, 2026, *Machine Learning and Knowledge
+Extraction* 8(11), 381, https://doi.org/10.3390/make8110381) is the `COND` reading of this package; xai-claims
+generalises it to several readings and libraries.
+
 ## Scope and limitations
 
 Tabular data and binary classification (the score is the probability of class 1, or any score passed as a

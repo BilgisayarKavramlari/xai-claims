@@ -36,7 +36,7 @@ from .readings import (
 )
 from .verifier import Verifier
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "Verifier", "Claim", "CounterfactualClaim", "RuleClaim", "claims_from_attribution", "from_shap", "from_lime",

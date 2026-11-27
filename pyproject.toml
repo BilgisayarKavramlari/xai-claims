@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xai-claims"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compile explanation outputs (SHAP, LIME, dalex, EBM, hermai, Anchors, counterfactuals) into explicit claims and test each claim by intervening on the model, under explicit readings."
 readme = "README.md"
 license = { text = "MIT" }
