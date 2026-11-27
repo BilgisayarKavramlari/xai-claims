@@ -1,5 +1,8 @@
 # xai-claims
 
+[![tests](https://github.com/BilgisayarKavramlari/xai-claims/actions/workflows/ci.yml/badge.svg)](https://github.com/BilgisayarKavramlari/xai-claims/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24593226.svg)](https://doi.org/10.5281/zenodo.24593226)
+
 **Compile explanation outputs into explicit claims and test each claim by intervening on the model.**
 
 An explanation of a prediction says things like *"worst radius pushes this prediction up"*. The sentence has no
@@ -99,8 +102,9 @@ the world.
 
 ## Citation
 
-If you use `xai-claims`, please cite the software (see `CITATION.cff`; a DOI is minted by Zenodo for every
-release).
+If you use `xai-claims`, please cite the software: Şeker, Ş. E. (2026). *xai-claims: compiling explanation outputs
+into testable claims*. Zenodo. https://doi.org/10.5281/zenodo.24593226 (all versions; each release also has its own
+DOI, e.g. v0.1.0: https://doi.org/10.5281/zenodo.24593227). See also `CITATION.cff`.
 
 ## License
 
