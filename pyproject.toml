@@ -9,7 +9,7 @@ description = "Compile explanation outputs (SHAP, LIME, dalex, EBM, hermai, Anch
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Şadi Evren Şeker" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["explainable AI", "XAI", "SHAP", "LIME", "explanation verification", "contrastive explanation", "model auditing"]
 classifiers = [
     "Development Status :: 3 - Alpha",
