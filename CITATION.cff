@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "xai-claims: compiling explanation outputs into testable claims"
+abstract: "Compiles the outputs of explanation libraries into explicit claims and tests each claim by intervening on the model under explicit readings (REF, COND, SLOPE, BIN)."
+type: software
+authors:
+  - family-names: "Şeker"
+    given-names: "Şadi Evren"
+    orcid: "https://orcid.org/0000-0002-7323-3695"
+    affiliation: "The University of Texas at Dallas"
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/BilgisayarKavramlari/xai-claims"
+keywords:
+  - explainable AI
+  - XAI
+  - explanation verification
+  - contrastive explanation
+  - SHAP
+  - LIME

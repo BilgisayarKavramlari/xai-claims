@@ -1,0 +1,10 @@
+{
+  "title": "xai-claims: compiling explanation outputs into testable claims",
+  "upload_type": "software",
+  "description": "Compiles the outputs of explanation libraries (SHAP, LIME, dalex, EBM, hermai, Anchors, counterfactuals) into explicit claims and tests each claim by intervening on the model under explicit readings (REF, COND, SLOPE, BIN).",
+  "creators": [
+    {"name": "Şeker, Şadi Evren", "orcid": "0000-0002-7323-3695", "affiliation": "The University of Texas at Dallas"}
+  ],
+  "license": "MIT",
+  "keywords": ["explainable AI", "XAI", "explanation verification", "contrastive explanation", "SHAP", "LIME"]
+}
